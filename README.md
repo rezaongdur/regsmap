@@ -1,0 +1,2 @@
+# regsmap
+Regenerate dokumen smap
